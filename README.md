@@ -9,20 +9,20 @@ Dies ist ein unoffizielles, eigenständiges Skill. Es wird nicht vom KERN-UX-Tea
 Installiere das Skill mit der [skills-CLI](https://skills.sh) aus deinem Projektverzeichnis:
 
 ```bash
-npx skills add tomkyle/kern-ux-language
+npx skills add tomkyle/kern-ux-language@v1.0.0
 ```
 
 Projektübergreifend installieren (global):
 
 ```bash
-npx skills add tomkyle/kern-ux-language -g
+npx skills add tomkyle/kern-ux-language@v1.0.0 -g
 ```
 
 ## Verwendung
 
-Bitte den Skill einfach darum, einen Text nach den KERN-Leitlinien zu überarbeiten. Gib dazu den Text direkt ein oder nenne den Dateipfad, zum Beispiel:
+Bitte den Skill einfach darum, einen Text nach den KERN-UX-Leitlinien zu überarbeiten. Gib dazu den Text direkt ein oder nenne den Dateipfad, zum Beispiel:
 
-> „Redigiere diesen Text nach KERN: …<Text>“
+> „Redigiere diesen Text nach dem  KERN-UX-Standard: …<Text>“
 
 Der Skill gibt ausschließlich den redigierten Text aus – ohne Kommentare und Änderungshinweise.
 
