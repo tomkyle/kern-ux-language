@@ -9,13 +9,13 @@ Dies ist ein unoffizielles, eigenständiges Skill. Es wird nicht vom KERN-UX-Tea
 Installiere das Skill mit der [skills-CLI](https://skills.sh) aus deinem Projektverzeichnis:
 
 ```bash
-npx skills add tomkyle/kern-ux-language@v1.0.0
+npx skills add tomkyle/kern-ux-language@1.0.0
 ```
 
 Projektübergreifend installieren (global):
 
 ```bash
-npx skills add tomkyle/kern-ux-language@v1.0.0 -g
+npx skills add tomkyle/kern-ux-language@1.0.0 -g
 ```
 
 ## Verwendung
